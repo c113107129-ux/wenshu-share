@@ -28,7 +28,7 @@ export default function Home() {
       <input placeholder="Email" value={f.email} onChange={e => setF({ ...f, email: e.target.value })} />
       <input type="password" placeholder="密碼（至少 6 字元）" value={f.pw} onChange={e => setF({ ...f, pw: e.target.value })} />
       <input placeholder="公開筆名（註冊用，不要用真實姓名）" value={f.pen} onChange={e => setF({ ...f, pen: e.target.value })} />
-      <button onClick={() => auth(false)}>登入</button><button className="ghost" onClick={() => auth(true)}>註冊</button><div className="mut">{msg}</div></div>}
+      <button onClick={() => auth(false)}>登入</button><button className="ghost" onClick={() => auth(true)}>註冊</button><div className="mut">{msg}</div><a className="mut" href="/reset">忘記密碼？</a></div>}
     <input placeholder="搜尋標題…" value={q} onChange={e => setQ(e.target.value)} />
     <div><button className={cat === '' && !hot ? '' : 'ghost'} onClick={() => { setCat(''); setHot(false) }}>最新</button>
       <button className={hot ? '' : 'ghost'} onClick={() => setHot(true)}>熱門</button>
